@@ -118,7 +118,7 @@ if (deck) {
     clearTimeout(timer);
     if (!autoplay || document.hidden || !visible || touching || gallery.open ||
         stack.contains(document.activeElement)) return;
-    timer = setTimeout(() => show(index + 1, false), 14000);
+    timer = setTimeout(() => show(index + 1, false), 4000);
   }
   function show(next, manual = true) {
     if (manual && stack.contains(document.activeElement)) one('.auto').focus({preventScroll:true});
