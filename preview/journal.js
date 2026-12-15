@@ -58,29 +58,28 @@ if (gallery && gallery.showModal) {
 }
 
 
-// Let the original three-second drawing play once, then return to the still.
+// The original GIF repeats indefinitely. Keep a still for reduced motion and pause.
 const sketch = one('.sketch');
 if (sketch) {
-  const still = sketch.querySelector('img');
-  const play = sketch.querySelector('button');
+  const drawing = sketch.querySelector('img');
+  const toggle = sketch.querySelector('button');
+  const icon = toggle.querySelector('path');
+  const still = drawing.getAttribute('src');
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  function animateSketch() {
-    if (play.disabled) return;
-    play.disabled = true;
-    const frame = new Image(205, 205);
-    frame.alt = still.alt;
-    function restore() {
-      frame.replaceWith(still);
-      play.disabled = false;
-    }
-    frame.onload = () => {
-      still.replaceWith(frame);
-      setTimeout(restore, 3000);
-    };
-    frame.onerror = () => { play.hidden = true; };
-    frame.src = '../index_files/devv.gif';
+  let playing = false;
+  function setPlayback(active) {
+    playing = active;
+    drawing.src = active ? '../index_files/devv.gif' : still;
+    toggle.title = active ? toggle.dataset.pause : toggle.dataset.play;
+    toggle.setAttribute('aria-label', toggle.title);
+    icon.setAttribute('d', active ? 'M4 3h4v14H4zM12 3h4v14h-4z' : 'M5 3l12 7-12 7z');
   }
-  play.hidden = false;
-  play.addEventListener('click', animateSketch);
-  if (!motion.matches) animateSketch();
+  drawing.addEventListener('error', () => {
+    if (playing) setPlayback(false);
+    toggle.hidden = true;
+  });
+  setPlayback(!motion.matches);
+  toggle.hidden = false;
+  toggle.addEventListener('click', () => setPlayback(!playing));
+  motion.addEventListener('change', () => setPlayback(!motion.matches));
 }
