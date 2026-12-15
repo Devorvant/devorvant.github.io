@@ -199,3 +199,6 @@ footer a:first-child{margin-right:auto}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
+
+#menu{display:none}
+svg.ext{display:inline-block;width:.87em;height:.87em;vertical-align:-.015em;max-width:none}
