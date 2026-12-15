@@ -57,3 +57,30 @@ if (gallery && gallery.showModal) {
   gallery.addEventListener('click', e => { if (e.target === gallery) gallery.close(); });
 }
 
+
+// Let the original three-second drawing play once, then return to the still.
+const sketch = one('.sketch');
+if (sketch) {
+  const still = sketch.querySelector('img');
+  const play = sketch.querySelector('button');
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function animateSketch() {
+    if (play.disabled) return;
+    play.disabled = true;
+    const frame = new Image(205, 205);
+    frame.alt = still.alt;
+    function restore() {
+      frame.replaceWith(still);
+      play.disabled = false;
+    }
+    frame.onload = () => {
+      still.replaceWith(frame);
+      setTimeout(restore, 3000);
+    };
+    frame.onerror = () => { play.hidden = true; };
+    frame.src = '../index_files/devv.gif';
+  }
+  play.hidden = false;
+  play.addEventListener('click', animateSketch);
+  if (!motion.matches) animateSketch();
+}

@@ -202,3 +202,47 @@ footer a:first-child{margin-right:auto}
 
 #menu{display:none}
 svg.ext{display:inline-block;width:.87em;height:.87em;vertical-align:-.015em;max-width:none}
+
+/* Portfolio and illustrated epigraph */
+.vvtol{display:inline-flex;align-items:center;gap:4px;padding-block:10px;font:600 15px/1.35 Arial,sans-serif;letter-spacing:.045em;color:var(--accent)}
+.vvtol:hover{color:var(--ink)}
+.vvtol svg.ext{width:14px;height:14px}
+.mast nav{margin-inline:auto}
+.motto{display:flex;justify-content:center;align-items:center;gap:clamp(22px,4vw,70px);border-bottom:1px solid var(--line);padding:10px 0}
+.motto>div{text-align:center}
+.motto p{font:italic clamp(25px,2.4vw,36px)/1.16 var(--serif);letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
+.motto p span{display:block}
+.motto em{display:flex;justify-content:center;align-items:center;gap:14px;color:var(--accent);font:400 clamp(17px,1.4vw,22px)/1.2 var(--serif);letter-spacing:.075em;margin-top:12px}
+.motto em:before,.motto em:after{content:'';height:1px;width:32px;background:currentColor;opacity:.5}
+.sketch{width:clamp(130px,12vw,185px);flex:none;position:relative;mix-blend-mode:multiply}
+.sketch img{width:100%;aspect-ratio:1;mask-image:linear-gradient(to right,transparent,#000 10%,#000 89%,transparent),linear-gradient(transparent,#000 13%,#000 89%,transparent);mask-composite:intersect}
+.sketch button{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end;justify-content:flex-start}
+.sketch svg{margin:0 0 1% 2%;color:var(--soft)}
+.sketch button:hover svg{color:var(--accent)}
+.sketch button:disabled{cursor:default}
+.sketch button:disabled svg{visibility:hidden}
+@media(max-width:1050px){
+ .vvtol{font-size:14px;gap:2px}.mast nav{gap:14px}
+}
+@media(max-width:850px){
+ .mast nav{margin:0}.motto{padding-block:12px}
+ .motto p{font-size:clamp(22px,3.3vw,26px)}
+}
+@media(max-width:710px){
+ .mast{gap:10px}.motto{gap:10px;padding-block:18px}
+ .motto p{font-size:clamp(20px,4.75vw,25px);line-height:1.15}
+ .motto p span{display:inline}.sketch{width:31%;max-width:139px}
+ .motto em{font-size:16px;letter-spacing:.04em;gap:8px;margin-top:10px}
+ .motto em:before,.motto em:after{width:17px}
+ .vvtol{font-size:13px;letter-spacing:.01em}.vvtol svg.ext{width:12px;height:12px}
+}
+@media(max-width:430px){
+ .mast{gap:7px}.brand strong{font-size:26px}.brand svg{width:27px}
+ .mast .langs{gap:4px;font-size:12px}.enhanced #menu{width:34px}
+}
+@media(max-width:374px){
+ .brand strong{font-size:23px}.brand{gap:4px}.brand svg{width:23px}
+ .vvtol{font-size:12px}.mast{gap:5px}.motto p{font-size:18px}.motto em{font-size:15px}
+ .motto em:before,.motto em:after{width:10px}
+}
+@media(max-width:340px){.vvtol svg.ext{display:none}.brand strong{font-size:21px}}
