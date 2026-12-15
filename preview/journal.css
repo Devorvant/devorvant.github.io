@@ -337,28 +337,14 @@ svg.ext{display:inline-block;width:.87em;height:.87em;vertical-align:-.015em;max
  .motto p{font-size:19px}.motto em{font-size:14px}
 }
 
-/* Separate text fades. The next picture blooms over a still, full-strength plate. */
+/* Keep the outgoing image opaque so the paper never flashes through. */
 @media(prefers-reduced-motion:no-preference){
- .stack .leaving{animation:keep-plate 1s linear}
- .leaving .lead>*,.leaving figcaption{animation:ink-out .2s ease-in both}
- .arriving .lead>*,.arriving figcaption{animation:ink-in .38s ease-out .21s backwards}
- .arriving .plate{animation:ink-in .9s ease-in-out}
- @supports (mask-image:radial-gradient(black,transparent)){
-  .arriving .plate{animation:wash 1s cubic-bezier(.36,.03,.35,1) backwards;
-   mask-image:radial-gradient(ellipse,#000 24%,rgba(0,0,0,.8) 44%,transparent 72%),
-    radial-gradient(ellipse,#000 20%,rgba(0,0,0,.75) 39%,transparent 72%),
-    radial-gradient(ellipse,#000 17%,transparent 72%),
-    radial-gradient(ellipse,#000 21%,transparent 72%);
-   mask-position:22% 64%,72% 31%,49% 79%,42% 23%;mask-repeat:no-repeat;
-   mask-size:500% 540%,530% 530%,525% 540%,590% 515%}
- }
+ .stack{--dissolve:2.6s}
+ .stack .leaving{animation:keep-plate var(--dissolve) linear}
+ .leaving .lead>*,.leaving figcaption{animation:ink-out .46s ease-in both}
+ .arriving .lead>*,.arriving figcaption{animation:ink-in .72s ease-out .47s backwards}
+ .arriving .plate{animation:ink-in var(--dissolve) cubic-bezier(.36,.08,.64,.92)}
 }
 @keyframes keep-plate{from,to{visibility:visible}}
 @keyframes ink-out{from{opacity:1}to{opacity:0}}
 @keyframes ink-in{from{opacity:0}to{opacity:1}}
-@keyframes wash{
- 0%{opacity:0;mask-size:0% 0%,0% 0%,0% 0%,0% 0%}
- 25%{opacity:.68;mask-size:83% 92%,51% 65%,23% 36%,20% 27%}
- 59%{opacity:1;mask-size:184% 185%,192% 212%,121% 152%,162% 134%}
- 100%{opacity:1;mask-size:500% 540%,530% 530%,525% 540%,590% 515%}
-}
