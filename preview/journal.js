@@ -122,9 +122,13 @@ if (deck) {
   }
   function show(next, manual = true) {
     if (manual && stack.contains(document.activeElement)) one('.auto').focus({preventScroll:true});
+    const previous = index;
     index = (next + slides.length) % slides.length;
+    if (previous === index) { schedule(); return; }
     slides.forEach((slide, i) => {
       const current = i === index;
+      slide.classList.toggle('leaving', previous === i);
+      slide.classList.toggle('arriving', current);
       slide.classList.toggle('current', current);
       slide.inert = !current;
       slide.setAttribute('aria-hidden', String(!current));

@@ -198,8 +198,6 @@ footer a:first-child{margin-right:auto}
  .kicker:before{width:19px}.case{column-gap:8px}.lead h1{font-size:11vw}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-
-
 #menu{display:none}
 svg.ext{display:inline-block;width:.87em;height:.87em;vertical-align:-.015em;max-width:none}
 
@@ -208,32 +206,14 @@ svg.ext{display:inline-block;width:.87em;height:.87em;vertical-align:-.015em;max
 .vvtol:hover{color:var(--ink)}
 .vvtol svg.ext{width:14px;height:14px}
 .mast nav{margin-inline:auto}
-.motto{display:flex;justify-content:center;align-items:center;gap:clamp(22px,4vw,70px);border-bottom:1px solid var(--line);padding:10px 0}
-.motto>div{text-align:center}
-.motto p{font:italic clamp(25px,2.4vw,36px)/1.16 var(--serif);letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
-.motto p span{display:block}
-.motto em{display:flex;justify-content:center;align-items:center;gap:14px;color:var(--accent);font:400 clamp(17px,1.4vw,22px)/1.2 var(--serif);letter-spacing:.075em;margin-top:12px}
-.motto em:before,.motto em:after{content:'';height:1px;width:32px;background:currentColor;opacity:.5}
-.sketch{width:clamp(130px,12vw,185px);flex:none;position:relative;mix-blend-mode:multiply}
-.sketch img{width:100%;aspect-ratio:1;mask-image:linear-gradient(to right,transparent,#000 10%,#000 89%,transparent),linear-gradient(transparent,#000 13%,#000 89%,transparent);mask-composite:intersect}
-.sketch button{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end;justify-content:flex-start}
-.sketch svg{margin:0 0 1% 2%;color:var(--soft)}
-.sketch button:hover svg{color:var(--accent)}
-.sketch button:disabled{cursor:default}
-.sketch button:disabled svg{visibility:hidden}
 @media(max-width:1050px){
  .vvtol{font-size:14px;gap:2px}.mast nav{gap:14px}
 }
 @media(max-width:850px){
- .mast nav{margin:0}.motto{padding-block:12px}
- .motto p{font-size:clamp(22px,3.3vw,26px)}
+ .mast nav{margin:0}
 }
 @media(max-width:710px){
- .mast{gap:10px}.motto{gap:10px;padding-block:18px}
- .motto p{font-size:clamp(20px,4.75vw,25px);line-height:1.15}
- .motto p span{display:inline}.sketch{width:31%;max-width:139px}
- .motto em{font-size:16px;letter-spacing:.04em;gap:8px;margin-top:10px}
- .motto em:before,.motto em:after{width:17px}
+ .mast{gap:10px}
  .vvtol{font-size:13px;letter-spacing:.01em}.vvtol svg.ext{width:12px;height:12px}
 }
 @media(max-width:430px){
@@ -242,20 +222,16 @@ svg.ext{display:inline-block;width:.87em;height:.87em;vertical-align:-.015em;max
 }
 @media(max-width:374px){
  .brand strong{font-size:23px}.brand{gap:4px}.brand svg{width:23px}
- .vvtol{font-size:12px}.mast{gap:5px}.motto p{font-size:18px}.motto em{font-size:15px}
- .motto em:before,.motto em:after{width:10px}
+ .vvtol{font-size:12px}.mast{gap:5px}
 }
 @media(max-width:340px){.vvtol svg.ext{display:none}.brand strong{font-size:21px}}
-
-/* The lettering on the old panoramic banner is behind the opaque paper centre. */
-.motto{position:relative;isolation:isolate;overflow:hidden}
-.motto:before{content:"";position:absolute;inset:-15px 0;z-index:-1;background:url("../index_files/mres_cover_1_v.jpg") center 27%/cover no-repeat;opacity:.63;filter:saturate(.77);transform:translateY(var(--drift,0px));mask-image:linear-gradient(to right,#000,rgba(0,0,0,.84) 9%,transparent 35%,transparent 65%,rgba(0,0,0,.84) 91%,#000),linear-gradient(transparent 6%,#000 38%,#000 71%,transparent 94%);mask-composite:intersect}
-.motto p,.motto em{text-shadow:0 0 7px var(--paper),0 0 12px var(--paper)}
 .sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap;margin:-1px}
 .issues{--space:clamp(24px,2.4vw,36px);position:relative;padding:var(--space) 0}
 .stack{display:grid;grid-template-columns:100%;touch-action:pan-y pinch-zoom}
-.stack .hero{grid-area:1/1;min-width:0;padding:0;visibility:hidden;opacity:0;pointer-events:none;transition:opacity .55s ease,visibility 0s .55s}
-.stack .hero.current{opacity:1;visibility:visible;pointer-events:auto;transition-delay:0s}
+.stack{isolation:isolate}
+.stack .hero{grid-area:1/1;min-width:0;padding:0;visibility:hidden;pointer-events:none}
+.stack .hero.current{visibility:visible;pointer-events:auto;z-index:1}
+.hero .plate{isolation:isolate;background:var(--paper)}
 .hero .lead{margin-bottom:46px;min-width:0}
 .cover-title{font-size:clamp(54px,6.1vw,88px);letter-spacing:-.05em;line-height:1;margin:20px 0}
 .cover-title em{display:block;color:var(--accent);font-weight:400;padding-bottom:.04em}
@@ -296,7 +272,6 @@ svg.ext{display:inline-block;width:.87em;height:.87em;vertical-align:-.015em;max
  .pager button{width:37px}.pager .back{margin-right:0}.pager .forward{margin-left:0}
  .cover-title{font-size:6.25vw}.hero:nth-child(3) .cover-title,html[lang=en] .hero:nth-child(2) .cover-title{font-size:5.85vw}
  .hero .lead p{font-size:15px}
- .motto:before{opacity:.47}
 }
 @media(max-width:710px){
  .issues{padding:21px 0 12px}
@@ -311,10 +286,75 @@ svg.ext{display:inline-block;width:.87em;height:.87em;vertical-align:-.015em;max
  .pager{position:static;justify-content:center;gap:3px;margin:12px auto 0}
  .pager button{width:clamp(33px,10vw,44px);min-height:44px}
  .pager .back{margin-left:0}.pager .auto{margin-left:6px}
- .motto:before{opacity:.34}
  .ticker{gap:2px}.contact h2{font-size:clamp(26px,7vw,34px)}
 }
 @media(max-width:374px){
  .hero .lead p{font-size:16px}.hero .lead .links{gap:11px}.hero .lead .primary{font-size:14px}
  .hero .lead .cover-title{font-size:10vw}.hero .lead .plots{font-size:13px}
+}
+
+/* Continuous landscape, with the original moving sketch printed in light ink. */
+.motto{position:relative;isolation:isolate;overflow:hidden;display:grid;place-items:center;
+ min-height:clamp(164px,15.2vw,214px);padding:24px 16%;background:#34533e;color:#fffdf1}
+.motto:before{content:"";position:absolute;inset:-14px 0;z-index:-1;
+ background:linear-gradient(180deg,rgba(8,30,39,.14),rgba(4,26,34,.35) 47%,rgba(3,22,26,.17)),
+ url("hills.webp") center 35%/cover no-repeat;transform:translateY(var(--drift,0px))}
+.motto>div{text-align:center;text-shadow:0 2px 4px #071a1aeb,0 0 16px #0f2a28cc}
+.motto p{font:italic clamp(25px,2.72vw,39px)/1.13 var(--serif);color:inherit;
+ letter-spacing:-.014em;text-wrap:balance}
+.motto p span{display:block}
+.motto em{display:flex;align-items:center;justify-content:center;gap:15px;
+ font:500 clamp(16px,1.43vw,21px)/1.25 var(--serif);letter-spacing:.1em;
+ color:#ffedb9;margin-top:14px}
+.motto em:before,.motto em:after{content:"";width:38px;height:1px;background:currentColor;opacity:.82}
+.sketch{width:clamp(126px,13vw,186px);position:absolute;right:1.2%;bottom:1%;mix-blend-mode:screen}
+.sketch img{width:100%;aspect-ratio:1;filter:grayscale(1) invert(1) contrast(2.15) brightness(1.7);
+ mask-image:radial-gradient(ellipse 66% 64% at 50% 49%,#000 68%,transparent 100%)}
+.sketch button{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end;justify-content:flex-end;color:#fff}
+.sketch svg{margin:0 0 5% 0;opacity:.8}
+.sketch button:hover svg{opacity:1}
+.sketch button:focus-visible{outline-color:white;outline-offset:-3px}
+@media(max-width:850px){
+ .motto{padding:21px 17%;min-height:154px}
+ .motto p{font-size:clamp(21px,3.55vw,27px)}
+ .sketch{width:17%}
+}
+@media(max-width:710px){
+ .motto{min-height:158px;padding:22px 26% 22px 4%}
+ .motto:before{background-position:center,54% 37%}
+ .motto p{font-size:clamp(20px,4.5vw,25px);line-height:1.14}
+ .motto p span{display:inline}
+ .motto em{font-size:16px;gap:8px;letter-spacing:.06em;margin-top:10px}
+ .motto em:before,.motto em:after{width:18px}
+ .sketch{width:26%;right:.5%;max-width:132px}
+}
+@media(max-width:374px){
+ .motto{padding-left:3%;min-height:150px}
+ .motto p{font-size:18px}.motto em{font-size:14px}
+}
+
+/* Separate text fades. The next picture blooms over a still, full-strength plate. */
+@media(prefers-reduced-motion:no-preference){
+ .stack .leaving{animation:keep-plate 1.85s linear}
+ .leaving .lead>*,.leaving figcaption{animation:ink-out .34s ease-in both}
+ .arriving .lead>*,.arriving figcaption{animation:ink-in .65s ease-out .36s backwards}
+ .arriving .plate{animation:ink-in 1.55s ease-in-out}
+ @supports (mask-image:radial-gradient(black,transparent)){
+  .arriving .plate{animation:wash 1.85s cubic-bezier(.36,.03,.35,1) backwards;
+   mask-image:radial-gradient(ellipse,#000 24%,rgba(0,0,0,.8) 44%,transparent 72%),
+    radial-gradient(ellipse,#000 20%,rgba(0,0,0,.75) 39%,transparent 72%),
+    radial-gradient(ellipse,#000 17%,transparent 72%),
+    radial-gradient(ellipse,#000 21%,transparent 72%);
+   mask-position:22% 64%,72% 31%,49% 79%,42% 23%;mask-repeat:no-repeat;
+   mask-size:500% 540%,530% 530%,525% 540%,590% 515%}
+ }
+}
+@keyframes keep-plate{from,to{visibility:visible}}
+@keyframes ink-out{from{opacity:1}to{opacity:0}}
+@keyframes ink-in{from{opacity:0}to{opacity:1}}
+@keyframes wash{
+ 0%{opacity:0;mask-size:0% 0%,0% 0%,0% 0%,0% 0%}
+ 25%{opacity:.68;mask-size:83% 92%,51% 65%,23% 36%,20% 27%}
+ 59%{opacity:1;mask-size:184% 185%,192% 212%,121% 152%,162% 134%}
+ 100%{opacity:1;mask-size:500% 540%,530% 530%,525% 540%,590% 515%}
 }
