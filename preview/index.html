@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#faf9f4">
 <title>Devorvant — Журнал Сергея Тетерина</title>
 <meta name="description" content="Инженерный журнал Сергея Тетерина. Авиация, мехатроника, компьютерное моделирование, эссе и живопись.">
-<link rel="stylesheet" href="journal.css?v=3">
-<script src="journal.js?v=3" defer></script>
+<link rel="stylesheet" href="journal.css?v=4">
+<script src="journal.js?v=4" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">К содержанию</a>
@@ -27,10 +27,12 @@
   <button type="button" data-play="Включить анимацию" data-pause="Остановить анимацию" hidden><svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path/></svg></button>
  </figure>
 </div>
-<section class="hero" aria-labelledby="headline">
+<section class="issues" aria-label="Обложки журнала">
+ <h1 class="sr">Devorvant · Авторский журнал Сергея Тетерина</h1>
+ <div class="stack"><section class="hero current" aria-labelledby="headline">
  <div class="lead">
   <div class="kicker">Авиация <span>/</span> Моделирование</div>
-  <h1 id="headline">От висения <em>к полёту</em></h1>
+  <h2 class="cover-title" id="headline">От висения <em>к полёту</em></h2>
   <p>Когда конвертоплану нужно больше всего мощности? Разбираю разгон от 5 до 207 км/ч на модели в MATLAB и Simulink.</p>
   <div class="links"><a class="primary" href="flight.html">Читать разбор <span>→</span></a>
   <a class="plots" href="flight.html#plots"><svg viewBox="0 0 22 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 1v17h19M5 13l5-6 4 3 6-8"/></svg>12 графиков</a></div>
@@ -42,6 +44,50 @@
    <noscript><a href="../index_files/VTOL.jpg">Исходный рендер <svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></a></noscript>
   </figcaption>
  </figure>
+</section>
+<section class="hero" aria-labelledby="headline2" inert aria-hidden="true">
+ <div class="lead">
+  <div class="kicker">Фантастика <span>/</span> Философия</div>
+  <h2 class="cover-title" id="headline2">Людены <em>и тишина</em></h2>
+  <p>Если человек изменится настолько, что перестанет считать себя человеком, поймём ли мы друг друга? Размышления о мире Стругацких.</p>
+  <div class="links"><a class="primary" href="../article1.html">Читать эссе <span>→</span></a></div>
+ </div>
+ <figure class="cover">
+  <a class="plate" href="../article1.html" tabindex="-1"><img src="ludens.webp?v=2" alt="Портрет на берегу моря" fetchpriority="low"></a>
+  <figcaption><span>Рис. 02 &nbsp; / &nbsp; Людены</span><span>ИИ-иллюстрация</span></figcaption>
+ </figure>
+</section>
+<section class="hero" aria-labelledby="headline3" inert aria-hidden="true">
+ <div class="lead">
+  <div class="kicker">Мехатроника <span>/</span> Эксперимент</div>
+  <h2 class="cover-title" id="headline3">Как погасить <em>вибрации?</em></h2>
+  <p>Пол под прибором колеблется. Что при этом происходит с платформой? Меняйте частоту и усиление обратной связи в интерактивной модели.</p>
+  <div class="links"><a class="primary" href="https://vvtol.com/preview/lab/">Запустить модель <span>→</span></a></div>
+ </div>
+ <figure class="cover">
+  <a class="plate" href="https://vvtol.com/preview/lab/" tabindex="-1"><img src="isolation.webp" alt="Акварель по фотографии одноосного стенда" fetchpriority="low"></a>
+  <figcaption><span>Рис. 03 &nbsp; / &nbsp; Одноосный стенд</span><span>ИИ-иллюстрация</span></figcaption>
+ </figure>
+</section>
+<section class="hero" aria-labelledby="headline4" inert aria-hidden="true">
+ <div class="lead">
+  <div class="kicker">Живопись <span>/</span> Из мастерской</div>
+  <h2 class="cover-title" id="headline4">Волга <em>у Калязина</em></h2>
+  <p>Лодки стоят у берега. Ветер заметен по вымпелам на мачтах, а над водой уже летит стая птиц.</p>
+  <div class="links"><a class="primary" href="../index_files/sw2.jpg" data-art="1">Рассмотреть картину <span>→</span></a><a class="plots" href="#art">Все картины</a></div>
+ </div>
+ <figure class="cover">
+  <a class="plate" href="../index_files/sw2.jpg" data-art="1" tabindex="-1"><img src="../index_files/sw2.jpg" alt="Парусники у берега Волги в Калязине" fetchpriority="low"></a>
+  <figcaption><span>Рис. 04 &nbsp; / &nbsp; Сергей Тетерин</span><span>Холст, масло</span></figcaption>
+ </figure>
+</section></div>
+ <div class="pager" role="group" aria-label="Выбор обложки" hidden>
+  <button type="button" class="back" aria-label="Предыдущая обложка">←</button>
+  <button type="button" data-issue="0" aria-label="01 · От висения к полёту" aria-current="true">01</button><button type="button" data-issue="1" aria-label="02 · Людены и тишина" aria-current="false">02</button><button type="button" data-issue="2" aria-label="03 · Как погасить вибрации?" aria-current="false">03</button><button type="button" data-issue="3" aria-label="04 · Волга у Калязина" aria-current="false">04</button>
+  <button type="button" class="forward" aria-label="Следующая обложка">→</button>
+  <button type="button" class="auto" data-play="Включить смену обложек" data-pause="Остановить смену обложек" aria-label="Остановить смену обложек" hidden><svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path/></svg></button>
+ </div>
+ <div class="sr" role="status" aria-atomic="true"></div>
 </section><section class="block" id="journal"><div class="row"><h2>Избранное</h2><a class="out" href="../blog.html">Все статьи <span aria-hidden="true"><svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></span></a></div>
 <div class="three"><article><a href="https://vvtol.com/preview/lab/"><div class="thumb"><img src="bench.avif" alt="Экспериментальный стенд" loading="lazy"></div>
  <div class="rubric">Мехатроника</div><h3>Как изолировать прибор от вибраций пола? <span aria-hidden="true"><svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></span></h3></a><p>Одноосный стенд и модель, в которой можно менять частоту и усиление обратной связи.</p></article><article><a href="../article1.html"><div class="thumb"><img src="ludens.webp?v=2" width="1100" height="660" alt="Мужчина оглядывается, за его спиной в море мерцает Млечный Путь" loading="lazy"></div>
@@ -58,11 +104,15 @@
 <dialog id="gallery" aria-labelledby="label"><div class="tools"><button id="prev" aria-label="Предыдущая картина">←</button><span id="label" aria-live="polite"></span><button id="next" aria-label="Следующая картина">→</button><button id="close" aria-label="Закрыть">×</button></div><img alt=""></dialog>
 </section><section class="block shelves" id="collections"><h2>Коллекции</h2>
  <details id="automation"><summary>Автоматизация и Telegram-каналы <small>07</small></summary><div class="mw-bots"><article class="mw-bot"><h3><a href="https://t.me/Kaggle_Forum" target="_blank" rel="noopener noreferrer">Kaggle Forum</a></h3><p>Новые темы по машинному обучению с форума Kaggle.</p><div class="mw-bot-links"><a href="https://www.kaggle.com/general" target="_blank" rel="noopener noreferrer">Источник</a></div><a class="channel" href="https://t.me/Kaggle_Forum" target="_blank" rel="noopener noreferrer">Открыть канал →</a></article><article class="mw-bot"><h3><a href="https://t.me/Echo_msk_ru_0" target="_blank" rel="noopener noreferrer">Эхо Москвы</a></h3><p>Подборка тезисов из комментариев к новостям и мнениям.</p><div class="mw-bot-links"><a href="https://www.echo.msk.ru" target="_blank" rel="noopener noreferrer">Источник</a></div><a class="channel" href="https://t.me/Echo_msk_ru_0" target="_blank" rel="noopener noreferrer">Открыть канал →</a></article><article class="mw-bot"><h3><a href="https://t.me/ebay_art" target="_blank" rel="noopener noreferrer">eBay Art</a></h3><p>Подборка картин маслом, выставленных на продажу на eBay.</p><div class="mw-bot-links"><a href="https://www.ebay.com/sch/551/i.html?_from=R40&amp;_nkw=art&amp;Originality=Original&amp;Size=Medium%2520%2528up%2520to%252036in%252E%2529&amp;Medium=Oil&amp;_udhi=20000&amp;_udlo=10&amp;Style=Impressionism%7CImpressionist&amp;Region%2520of%2520Origin=Europe&amp;LH_BIN=1&amp;Subject=Seascape%252F%2520Nautical%7CLandscape%7CArchitecture%7CPortrait&amp;Features=Signed&amp;_dcat=551&amp;_sop=10&amp;_ipg=200&amp;rt=nc" target="_blank" rel="noopener noreferrer">Источник</a></div><a class="channel" href="https://t.me/ebay_art" target="_blank" rel="noopener noreferrer">Открыть канал →</a></article><article class="mw-bot"><h3><a href="https://t.me/Change_org_petition" target="_blank" rel="noopener noreferrer">Петиции Change.org</a></h3><p>Российские петиции об уголовных делах и собранная база данных.</p><div class="mw-bot-links"><a href="https://www.change.org" target="_blank" rel="noopener noreferrer">Источник</a><a href="https://www.kaggle.com/devorvant/criminal-proceedings-petitions-changeorg-rusworld" target="_blank" rel="noopener noreferrer">База данных</a></div><a class="channel" href="https://t.me/Change_org_petition" target="_blank" rel="noopener noreferrer">Открыть канал →</a></article><article class="mw-bot"><h3><a href="https://t.me/econos" target="_blank" rel="noopener noreferrer">Экономический календарь</a></h3><p>Оповещения о важных экономических событиях и историческая база данных.</p><div class="mw-bot-links"><a href="https://www.investing.com/economic-calendar/" target="_blank" rel="noopener noreferrer">Источник</a><a href="https://www.kaggle.com/devorvant/economic-calendar" target="_blank" rel="noopener noreferrer">База данных</a></div><a class="channel" href="https://t.me/econos" target="_blank" rel="noopener noreferrer">Открыть канал →</a></article><article class="mw-bot"><h3><a href="https://t.me/tattoo_free_art_film" target="_blank" rel="noopener noreferrer">Tattoo Art</a></h3><p>Художественные фотографии людей с татуировками.</p><div class="mw-bot-links"></div><a class="channel" href="https://t.me/tattoo_free_art_film" target="_blank" rel="noopener noreferrer">Открыть канал →</a></article><article class="mw-bot"><h3><a href="https://t.me/matlab_simulink_blog" target="_blank" rel="noopener noreferrer">Блог MATLAB и Simulink</a></h3><p>Инженерные материалы из блога MathWorks.</p><div class="mw-bot-links"><a href="https://blogs.mathworks.com/?s_tid=gn_mlc_blg" target="_blank" rel="noopener noreferrer">Источник</a></div><a class="channel" href="https://t.me/matlab_simulink_blog" target="_blank" rel="noopener noreferrer">Открыть канал →</a></article></div></details>
- <details id="inspiration"><summary>Музыка и кино <small>08</small></summary><ul class="mw-inspiration"><li><a href="https://youtu.be/BoqSYM4ZS-E?feature=shared" target="_blank" rel="noopener noreferrer">LP — Lost On You</a><span>Музыкальный клип</span></li><li><a href="https://youtu.be/EDvFUXXsrDg?feature=shared" target="_blank" rel="noopener noreferrer">Через терни к звёздам</a><span>Фильм</span></li><li><a href="https://youtu.be/YnzgdBAKyJo?feature=shared" target="_blank" rel="noopener noreferrer">Casino Royale — Chris Cornell</a><span>Музыкальный клип</span></li><li><a href="https://www.youtube.com/watch?v=78NELYY11Vw" target="_blank" rel="noopener noreferrer">Adriano Celentano — Confessa</a><span>Музыкальный клип</span></li><li><a href="https://youtu.be/rPhLOrJqdvY?feature=shared" target="_blank" rel="noopener noreferrer">Человек на Луне, фрагмент</a><span>Фильм, сцена</span></li><li><a href="https://youtu.be/IWHAc65krLM?feature=shared" target="_blank" rel="noopener noreferrer">Валериан и город тысячи планет</a><span>Музыкальный клип, фильм</span></li><li><a href="https://youtu.be/spn9hW3PQnw?feature=shared" target="_blank" rel="noopener noreferrer">Giorgos Mazonakis — Savvato</a><span>Музыкальный клип</span></li><li><a href="https://www.youtube.com/watch?v=fQhcOJHTdb4" target="_blank" rel="noopener noreferrer">Принц Египта</a><span>Библейское, музыкальный клип</span></li></ul></details></section><section id="contacts" class="block contact"><div><div class="kicker">Контакты</div>
-<h2>Обсудить задачу</h2><p>Для начала достаточно описать задачу и рассказать, какие измерения или расчёты уже есть.</p></div>
+ <details id="inspiration"><summary>Музыка и кино <small>08</small></summary><ul class="mw-inspiration"><li><a href="https://youtu.be/BoqSYM4ZS-E?feature=shared" target="_blank" rel="noopener noreferrer">LP — Lost On You</a><span>Музыкальный клип</span></li><li><a href="https://youtu.be/EDvFUXXsrDg?feature=shared" target="_blank" rel="noopener noreferrer">Через терни к звёздам</a><span>Фильм</span></li><li><a href="https://youtu.be/YnzgdBAKyJo?feature=shared" target="_blank" rel="noopener noreferrer">Casino Royale — Chris Cornell</a><span>Музыкальный клип</span></li><li><a href="https://www.youtube.com/watch?v=78NELYY11Vw" target="_blank" rel="noopener noreferrer">Adriano Celentano — Confessa</a><span>Музыкальный клип</span></li><li><a href="https://youtu.be/rPhLOrJqdvY?feature=shared" target="_blank" rel="noopener noreferrer">Человек на Луне, фрагмент</a><span>Фильм, сцена</span></li><li><a href="https://youtu.be/IWHAc65krLM?feature=shared" target="_blank" rel="noopener noreferrer">Валериан и город тысячи планет</a><span>Музыкальный клип, фильм</span></li><li><a href="https://youtu.be/spn9hW3PQnw?feature=shared" target="_blank" rel="noopener noreferrer">Giorgos Mazonakis — Savvato</a><span>Музыкальный клип</span></li><li><a href="https://www.youtube.com/watch?v=fQhcOJHTdb4" target="_blank" rel="noopener noreferrer">Принц Египта</a><span>Библейское, музыкальный клип</span></li></ul></details></section><div class="ticker">
+ <div class="tape"><div class="line"><p class="statement">Мы не приемлем любую форму агрессии. Мы стараемся поддерживать человеческий облик.</p></div></div>
+ <button type="button" class="run" data-play="Включить бегущую строку" data-pause="Остановить бегущую строку" aria-label="Остановить бегущую строку" hidden><svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path/></svg></button>
+</div>
+<section id="contacts" class="block contact"><div>
+<h2>Контакты и сотрудничество</h2><p>Открыт к интересным инженерным задачам, совместным исследованиям, экспериментам и просто содержательным разговорам.</p></div>
 <div><a class="address" href="mailto:devorvant@gmail.com">devorvant@gmail.com</a>
 <div class="links"><a class="out" href="https://vvtol.com/">VVTOL.com <span aria-hidden="true"><svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></span></a><a class="out" href="https://t.me/Devorvant">Telegram <span aria-hidden="true"><svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></span></a><a class="out" href="https://www.linkedin.com/in/sergey-teterin/">LinkedIn <span aria-hidden="true"><svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></span></a></div>
 <details><summary>Поддержать проект</summary><div class="mw-support"><p>Если хотите помочь развитию проектов или разместить рекламу — Bitcoin-кошелёк:<code>16ATcBdaW29e3GNAf6WWT1GgEmGRpQV1a5</code></p></div></details></div>
-</section><p class="statement">Мы не приемлем любую форму агрессии. Мы стараемся поддерживать человеческий облик.</p></main>
+</section></main>
 <footer class="wrap"><a href="./">Devorvant · Сергей Тетерин</a><a href="#contacts">Связаться</a><a href="#top">Наверх ↑</a></footer>
 </body></html>

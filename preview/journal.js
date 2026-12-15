@@ -20,7 +20,7 @@ document.addEventListener('keydown', e => {
 const modes = one('.modes');
 if (modes) {
   const tabs = [...modes.querySelectorAll('button')];
-  const images = document.querySelectorAll('.plate img');
+  const images = document.querySelectorAll('.hero:first-child .plate img');
   modes.hidden = false;
   tabs.forEach((tab, index) => tab.addEventListener('click', () => {
     tabs.forEach((item, i) => {
@@ -45,6 +45,12 @@ if (gallery && gallery.showModal) {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     paint(i);
+    gallery.showModal();
+  }));
+  document.querySelectorAll("[data-art]").forEach(link => link.addEventListener("click", e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    paint(Number(link.dataset.art));
     gallery.showModal();
   }));
   one('#prev').onclick = () => paint(current-1);
@@ -82,4 +88,108 @@ if (sketch) {
   toggle.hidden = false;
   toggle.addEventListener('click', () => setPlayback(!playing));
   motion.addEventListener('change', () => setPlayback(!motion.matches));
+}
+
+const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+function playbackControl(button, change) {
+  let on;
+  function set(value) {
+    on = value;
+    button.title = on ? button.dataset.pause : button.dataset.play;
+    button.setAttribute('aria-label', button.title);
+    button.querySelector('path').setAttribute('d', on ? 'M4 3h4v14H4zM12 3h4v14h-4z' : 'M5 3l12 7-12 7z');
+    change(on);
+  }
+  button.hidden = false;
+  button.addEventListener('click', () => set(!on));
+  motionPreference.addEventListener('change', () => set(!motionPreference.matches));
+  set(!motionPreference.matches);
+  return set;
+}
+
+const deck = one('.issues');
+if (deck) {
+  const slides = [...deck.querySelectorAll('.hero')];
+  const choices = [...deck.querySelectorAll('[data-issue]')];
+  const stack = one('.stack');
+  const status = deck.querySelector('[role=status]');
+  let index = 0, timer, autoplay, visible = true, touching = false;
+  function schedule() {
+    clearTimeout(timer);
+    if (!autoplay || document.hidden || !visible || touching || gallery.open ||
+        stack.contains(document.activeElement)) return;
+    timer = setTimeout(() => show(index + 1, false), 14000);
+  }
+  function show(next, manual = true) {
+    if (manual && stack.contains(document.activeElement)) one('.auto').focus({preventScroll:true});
+    index = (next + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      const current = i === index;
+      slide.classList.toggle('current', current);
+      slide.inert = !current;
+      slide.setAttribute('aria-hidden', String(!current));
+      choices[i].setAttribute('aria-current', String(current));
+    });
+    if (manual) status.textContent = choices[index].getAttribute('aria-label');
+    schedule();
+  }
+  one('.pager').hidden = false;
+  choices.forEach((choice, i) => choice.addEventListener('click', () => show(i)));
+  one('.forward').addEventListener('click', () => show(index + 1));
+  one('.back').addEventListener('click', () => show(index - 1));
+  playbackControl(one('.auto'), on => { autoplay = on; schedule(); });
+  deck.addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.metaKey || !['ArrowLeft','ArrowRight'].includes(e.key)) return;
+    e.preventDefault();
+    show(index + (e.key === 'ArrowLeft' ? -1 : 1));
+    choices[index].focus({preventScroll:true});
+  });
+  let origin = null;
+  stack.addEventListener('touchstart', e => {
+    touching = true;
+    origin = e.touches.length === 1 ? e.touches[0] : null;
+    schedule();
+  }, {passive:true});
+  function release() { origin = null; touching = false; schedule(); }
+  stack.addEventListener('touchcancel', release, {passive:true});
+  stack.addEventListener('touchend', e => {
+    if (origin && !e.touches.length) {
+      const dx = e.changedTouches[0].clientX - origin.clientX;
+      const dy = e.changedTouches[0].clientY - origin.clientY;
+      if (Math.abs(dx) > 42 && Math.abs(dx) > 1.6 * Math.abs(dy)) {
+        if (e.cancelable) e.preventDefault();
+        show(index + (dx < 0 ? 1 : -1));
+      }
+    }
+    release();
+  }, {passive:false});
+  stack.addEventListener('focusin', schedule);
+  stack.addEventListener('focusout', () => queueMicrotask(schedule));
+  gallery.addEventListener('close', schedule);
+  document.addEventListener('visibilitychange', schedule);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      schedule();
+    }).observe(deck);
+  }
+  const banner = one('.motto');
+  function drift(){
+    const y = motionPreference.matches ? 0 : Math.min(12, window.scrollY * .055);
+    banner.style.setProperty('--drift', y + 'px');
+  }
+  window.addEventListener('scroll', drift, {passive:true});
+  motionPreference.addEventListener('change', drift);
+  drift();
+}
+
+const ticker = one('.ticker');
+if (ticker) {
+  const line = ticker.querySelector('.line');
+  for (let i=0; i<3; i++) {
+    const copy = line.firstElementChild.cloneNode(true);
+    copy.setAttribute('aria-hidden','true');
+    line.append(copy);
+  }
+  playbackControl(ticker.querySelector('button'), active => ticker.classList.toggle('scrolling', active));
 }

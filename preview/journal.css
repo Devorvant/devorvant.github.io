@@ -246,3 +246,75 @@ svg.ext{display:inline-block;width:.87em;height:.87em;vertical-align:-.015em;max
  .motto em:before,.motto em:after{width:10px}
 }
 @media(max-width:340px){.vvtol svg.ext{display:none}.brand strong{font-size:21px}}
+
+/* The lettering on the old panoramic banner is behind the opaque paper centre. */
+.motto{position:relative;isolation:isolate;overflow:hidden}
+.motto:before{content:"";position:absolute;inset:-15px 0;z-index:-1;background:url("../index_files/mres_cover_1_v.jpg") center 27%/cover no-repeat;opacity:.63;filter:saturate(.77);transform:translateY(var(--drift,0px));mask-image:linear-gradient(to right,#000,rgba(0,0,0,.84) 9%,transparent 35%,transparent 65%,rgba(0,0,0,.84) 91%,#000),linear-gradient(transparent 6%,#000 38%,#000 71%,transparent 94%);mask-composite:intersect}
+.motto p,.motto em{text-shadow:0 0 7px var(--paper),0 0 12px var(--paper)}
+.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap;margin:-1px}
+.issues{--space:clamp(24px,2.4vw,36px);position:relative;padding:var(--space) 0}
+.stack{display:grid;grid-template-columns:100%;touch-action:pan-y pinch-zoom}
+.stack .hero{grid-area:1/1;min-width:0;padding:0;visibility:hidden;opacity:0;pointer-events:none;transition:opacity .55s ease,visibility 0s .55s}
+.stack .hero.current{opacity:1;visibility:visible;pointer-events:auto;transition-delay:0s}
+.hero .lead{margin-bottom:46px;min-width:0}
+.cover-title{font-size:clamp(54px,6.1vw,88px);letter-spacing:-.05em;line-height:1;margin:20px 0}
+.cover-title em{display:block;color:var(--accent);font-weight:400;padding-bottom:.04em}
+.hero:nth-child(3) .cover-title,html[lang=en] .hero:nth-child(2) .cover-title{font-size:clamp(49px,5.55vw,79px)}
+.hero .cover{min-width:0}
+.cover .plate{display:block;width:100%}
+.cover figcaption{min-height:42px}
+.hero:nth-child(2) .plate img,.hero:nth-child(4) .plate img{mask-image:none;mix-blend-mode:normal}
+.hero:nth-child(4) .plate img{object-position:center 30%}
+.hero:nth-child(3) .plate img{mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent),linear-gradient(transparent,#000 2%,#000 97%,transparent);mask-composite:intersect}
+.pager{display:flex;align-items:center;gap:3px;position:absolute;bottom:var(--space);left:0}
+.pager button,.ticker button{display:grid;place-items:center;min-height:42px;width:40px;color:var(--soft);font:15px/1 var(--mono);position:relative}
+.pager button[aria-current=true],.pager button:hover,.ticker button:hover{color:var(--accent)}
+.pager button[aria-current=true]{font-weight:bold}
+.pager button[aria-current=true]:after{content:"";position:absolute;inset:auto 7px 2px;height:2px;background:var(--accent)}
+.pager .back,.pager .forward{font:23px/1 Arial;color:var(--ink)}
+.pager .back{margin-left:-8px;margin-right:4px}
+.pager .forward{margin-left:4px}
+.pager .auto{margin-left:9px}
+.pager .auto:before{content:"";height:17px;width:1px;background:var(--line);position:absolute;left:-4px}
+.ticker{display:flex;gap:10px;align-items:center;padding:11px 0;border-top:1px solid var(--line);color:var(--soft)}
+.ticker .statement{font:italic clamp(19px,1.66vw,25px)/1.45 var(--serif);margin:0;color:var(--ink)}
+.tape{min-width:0;flex:1;overflow:hidden}
+.ticker button{flex:none}
+.ticker.scrolling .tape{mask-image:linear-gradient(to right,transparent,#000 3%,#000 97%,transparent)}
+.scrolling .line{display:flex;width:max-content;animation:pass 34s linear infinite}
+.scrolling .statement{white-space:nowrap;display:flex;align-items:center}
+.scrolling .statement:after{content:"";display:inline-block;width:5px;height:5px;background:var(--accent);margin:0 3vw;border-radius:50%}
+@keyframes pass{to{transform:translateX(-25%)}}
+@media (hover:hover){.scrolling .tape:hover .line{animation-play-state:paused}}
+.ticker:not(.scrolling) [aria-hidden=true]{display:none}
+.contact h2{margin-top:0;font-size:clamp(31px,3.2vw,48px)}
+@media(max-width:1050px){
+ .hero .lead p{font-size:16px;line-height:1.45}.hero .links{margin-top:18px}
+ .pager{gap:0}.hero .lead{margin-bottom:54px}.cover-title{margin:14px 0}
+}
+@media(max-width:850px){
+ .pager button{width:37px}.pager .back{margin-right:0}.pager .forward{margin-left:0}
+ .cover-title{font-size:6.25vw}.hero:nth-child(3) .cover-title,html[lang=en] .hero:nth-child(2) .cover-title{font-size:5.85vw}
+ .hero .lead p{font-size:15px}
+ .motto:before{opacity:.47}
+}
+@media(max-width:710px){
+ .issues{padding:21px 0 12px}
+ .stack .hero{align-content:start;align-items:start;gap:13px}
+ .hero .lead .cover-title{font-size:clamp(35px,10.2vw,59px);order:1;margin:0;text-wrap:balance;line-height:1.05}
+ .cover-title em{display:inline}
+ .hero .lead p{font-size:17px}.hero .lead .links{margin:2px 0 0;gap:14px;align-self:start}
+ .hero .cover .plate{width:min(100%,520px);margin:auto}
+ .hero .plate img{object-fit:cover}
+ .hero:nth-child(4) .plate img{object-fit:contain}
+ .cover figcaption{min-height:36px;margin:auto;max-width:520px}
+ .pager{position:static;justify-content:center;gap:3px;margin:12px auto 0}
+ .pager button{width:clamp(33px,10vw,44px);min-height:44px}
+ .pager .back{margin-left:0}.pager .auto{margin-left:6px}
+ .motto:before{opacity:.34}
+ .ticker{gap:2px}.contact h2{font-size:clamp(26px,7vw,34px)}
+}
+@media(max-width:374px){
+ .hero .lead p{font-size:16px}.hero .lead .links{gap:11px}.hero .lead .primary{font-size:14px}
+ .hero .lead .cover-title{font-size:10vw}.hero .lead .plots{font-size:13px}
+}

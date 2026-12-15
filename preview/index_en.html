@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#faf9f4">
 <title>Devorvant — A journal by Sergey Teterin</title>
 <meta name="description" content="Sergey Teterin’s journal of engineering, aviation, mechatronics, simulation, essays and painting.">
-<link rel="stylesheet" href="journal.css?v=3">
-<script src="journal.js?v=3" defer></script>
+<link rel="stylesheet" href="journal.css?v=4">
+<script src="journal.js?v=4" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -27,11 +27,13 @@
   <button type="button" data-play="Play animation" data-pause="Pause animation" hidden><svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path/></svg></button>
  </figure>
 </div>
-<section class="hero" aria-labelledby="headline">
+<section class="issues" aria-label="Journal covers">
+ <h1 class="sr">Devorvant · A journal by Sergey Teterin</h1>
+ <div class="stack"><section class="hero current" aria-labelledby="headline">
  <div class="lead">
   <div class="kicker">Aviation <span>/</span> Simulation</div>
-  <h1 id="headline">From hover <em>to flight</em></h1>
-  <p>How much power does a tiltrotor need as it accelerates into forward flight? I use a MATLAB and Simulink model to trace the changes in speed, altitude and power.</p>
+  <h2 class="cover-title" id="headline">From hover <em>to flight</em></h2>
+  <p>When does a tiltrotor need the most power? I model the transition in MATLAB and Simulink.</p>
   <div class="links"><a class="primary" href="flight_en.html">Read the study <span>→</span></a>
   <a class="plots" href="flight_en.html#plots"><svg viewBox="0 0 22 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 1v17h19M5 13l5-6 4 3 6-8"/></svg>12 plots</a></div>
  </div>
@@ -42,6 +44,50 @@
    <noscript><a href="../index_files/VTOL.jpg">Original render <svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></a></noscript>
   </figcaption>
  </figure>
+</section>
+<section class="hero" aria-labelledby="headline2" inert aria-hidden="true">
+ <div class="lead">
+  <div class="kicker">Fiction <span>/</span> Philosophy</div>
+  <h2 class="cover-title" id="headline2">The silence <em>of the Ludens</em></h2>
+  <p>If some of us evolve beyond what we call human, will we still understand each other? An essay on the Strugatsky brothers.</p>
+  <div class="links"><a class="primary" href="../article1_en.html">Read the essay <span>→</span></a></div>
+ </div>
+ <figure class="cover">
+  <a class="plate" href="../article1_en.html" tabindex="-1"><img src="ludens.webp?v=2" alt="Portrait by the sea" fetchpriority="low"></a>
+  <figcaption><span>Fig. 02 &nbsp; / &nbsp; Ludens</span><span>AI illustration</span></figcaption>
+ </figure>
+</section>
+<section class="hero" aria-labelledby="headline3" inert aria-hidden="true">
+ <div class="lead">
+  <div class="kicker">Mechatronics <span>/</span> Experiment</div>
+  <h2 class="cover-title" id="headline3">How to stop <em>vibrations</em></h2>
+  <p>The floor beneath an instrument vibrates. How does the platform respond? Change the frequency and feedback gain in the interactive model.</p>
+  <div class="links"><a class="primary" href="https://vvtol.com/preview/lab/">Try the simulation <span>→</span></a></div>
+ </div>
+ <figure class="cover">
+  <a class="plate" href="https://vvtol.com/preview/lab/" tabindex="-1"><img src="isolation.webp" alt="Watercolor based on a photograph of the test bench" fetchpriority="low"></a>
+  <figcaption><span>Fig. 03 &nbsp; / &nbsp; Single-axis bench</span><span>AI illustration</span></figcaption>
+ </figure>
+</section>
+<section class="hero" aria-labelledby="headline4" inert aria-hidden="true">
+ <div class="lead">
+  <div class="kicker">Painting <span>/</span> From the studio</div>
+  <h2 class="cover-title" id="headline4">The Volga <em>at Kalyazin</em></h2>
+  <p>The sailboats lie still along the shore. Only the pennants give away the wind. Over the river, a flock of birds is already in flight.</p>
+  <div class="links"><a class="primary" href="../index_files/sw2.jpg" data-art="1">View painting <span>→</span></a><a class="plots" href="#art">All paintings</a></div>
+ </div>
+ <figure class="cover">
+  <a class="plate" href="../index_files/sw2.jpg" data-art="1" tabindex="-1"><img src="../index_files/sw2.jpg" alt="Sailboats along the Volga at Kalyazin" fetchpriority="low"></a>
+  <figcaption><span>Fig. 04 &nbsp; / &nbsp; Sergey Teterin</span><span>Oil on canvas</span></figcaption>
+ </figure>
+</section></div>
+ <div class="pager" role="group" aria-label="Choose a cover" hidden>
+  <button type="button" class="back" aria-label="Previous cover">←</button>
+  <button type="button" data-issue="0" aria-label="01 · From hover to flight" aria-current="true">01</button><button type="button" data-issue="1" aria-label="02 · The silence of the Ludens" aria-current="false">02</button><button type="button" data-issue="2" aria-label="03 · How to stop vibrations" aria-current="false">03</button><button type="button" data-issue="3" aria-label="04 · The Volga at Kalyazin" aria-current="false">04</button>
+  <button type="button" class="forward" aria-label="Next cover">→</button>
+  <button type="button" class="auto" data-play="Play slideshow" data-pause="Pause slideshow" aria-label="Pause slideshow" hidden><svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path/></svg></button>
+ </div>
+ <div class="sr" role="status" aria-atomic="true"></div>
 </section><section class="block" id="journal"><div class="row"><h2>Selected stories</h2><a class="out" href="../blog_en.html">All articles <span aria-hidden="true"><svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></span></a></div>
 <div class="three"><article><a href="https://vvtol.com/preview/lab/"><div class="thumb"><img src="bench.avif" alt="Experimental vibration test rig" loading="lazy"></div>
  <div class="rubric">Mechatronics</div><h3>Can an instrument stay still on a vibrating floor? <span aria-hidden="true"><svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></span></h3></a><p>Explore a single-axis bench and vary the frequency and feedback gain in a simulation.</p></article><article><a href="../article1_en.html"><div class="thumb"><img src="ludens.webp?v=2" width="1100" height="660" alt="A man looks back at us as the Milky Way glimmers in the sea" loading="lazy"></div>
@@ -58,11 +104,15 @@
 <dialog id="gallery" aria-labelledby="label"><div class="tools"><button id="prev" aria-label="Previous painting">←</button><span id="label" aria-live="polite"></span><button id="next" aria-label="Next painting">→</button><button id="close" aria-label="Close">×</button></div><img alt=""></dialog>
 </section><section class="block shelves" id="collections"><h2>Collections</h2>
  <details id="automation"><summary>Automation and Telegram channels <small>07</small></summary><div class="mw-bots"><article class="mw-bot"><h3><a href="https://t.me/Kaggle_Forum" target="_blank" rel="noopener noreferrer">Kaggle Forum</a></h3><p>New machine learning topics from the Kaggle forum.</p><div class="mw-bot-links"><a href="https://www.kaggle.com/general" target="_blank" rel="noopener noreferrer">Source</a></div><a class="channel" href="https://t.me/Kaggle_Forum" target="_blank" rel="noopener noreferrer">Open channel →</a></article><article class="mw-bot"><h3><a href="https://t.me/Echo_msk_ru_0" target="_blank" rel="noopener noreferrer">Echo of Moscow</a></h3><p>Selected ideas from comments on news and opinion pieces.</p><div class="mw-bot-links"><a href="https://www.echo.msk.ru" target="_blank" rel="noopener noreferrer">Source</a></div><a class="channel" href="https://t.me/Echo_msk_ru_0" target="_blank" rel="noopener noreferrer">Open channel →</a></article><article class="mw-bot"><h3><a href="https://t.me/ebay_art" target="_blank" rel="noopener noreferrer">eBay Art</a></h3><p>A selection of oil paintings offered for sale on eBay.</p><div class="mw-bot-links"><a href="https://www.ebay.com/sch/551/i.html?_from=R40&amp;_nkw=art&amp;Originality=Original&amp;Size=Medium%2520%2528up%2520to%252036in%252E%2529&amp;Medium=Oil&amp;_udhi=20000&amp;_udlo=10&amp;Style=Impressionism%7CImpressionist&amp;Region%2520of%2520Origin=Europe&amp;LH_BIN=1&amp;Subject=Seascape%252F%2520Nautical%7CLandscape%7CArchitecture%7CPortrait&amp;Features=Signed&amp;_dcat=551&amp;_sop=10&amp;_ipg=200&amp;rt=nc" target="_blank" rel="noopener noreferrer">Source</a></div><a class="channel" href="https://t.me/ebay_art" target="_blank" rel="noopener noreferrer">Open channel →</a></article><article class="mw-bot"><h3><a href="https://t.me/Change_org_petition" target="_blank" rel="noopener noreferrer">Change.org Petitions</a></h3><p>Russian petitions concerning criminal proceedings, with a collected dataset.</p><div class="mw-bot-links"><a href="https://www.change.org" target="_blank" rel="noopener noreferrer">Source</a><a href="https://www.kaggle.com/devorvant/criminal-proceedings-petitions-changeorg-rusworld" target="_blank" rel="noopener noreferrer">Dataset</a></div><a class="channel" href="https://t.me/Change_org_petition" target="_blank" rel="noopener noreferrer">Open channel →</a></article><article class="mw-bot"><h3><a href="https://t.me/econos" target="_blank" rel="noopener noreferrer">Economic Calendar</a></h3><p>Alerts for important economic events, with a historical dataset.</p><div class="mw-bot-links"><a href="https://www.investing.com/economic-calendar/" target="_blank" rel="noopener noreferrer">Source</a><a href="https://www.kaggle.com/devorvant/economic-calendar" target="_blank" rel="noopener noreferrer">Dataset</a></div><a class="channel" href="https://t.me/econos" target="_blank" rel="noopener noreferrer">Open channel →</a></article><article class="mw-bot"><h3><a href="https://t.me/tattoo_free_art_film" target="_blank" rel="noopener noreferrer">Tattoo Art</a></h3><p>Artistic photography featuring people with tattoos.</p><div class="mw-bot-links"></div><a class="channel" href="https://t.me/tattoo_free_art_film" target="_blank" rel="noopener noreferrer">Open channel →</a></article><article class="mw-bot"><h3><a href="https://t.me/matlab_simulink_blog" target="_blank" rel="noopener noreferrer">MATLAB &amp; Simulink Blog</a></h3><p>Engineering insights from the MathWorks blog.</p><div class="mw-bot-links"><a href="https://blogs.mathworks.com/?s_tid=gn_mlc_blg" target="_blank" rel="noopener noreferrer">Source</a></div><a class="channel" href="https://t.me/matlab_simulink_blog" target="_blank" rel="noopener noreferrer">Open channel →</a></article></div></details>
- <details id="inspiration"><summary>Music and film <small>08</small></summary><ul class="mw-inspiration"><li><a href="https://youtu.be/BoqSYM4ZS-E?feature=shared" target="_blank" rel="noopener noreferrer">LP — Lost On You</a><span>Music video</span></li><li><a href="https://youtu.be/EDvFUXXsrDg?feature=shared" target="_blank" rel="noopener noreferrer">Through thorns to the stars</a><span>Video</span></li><li><a href="https://youtu.be/YnzgdBAKyJo?feature=shared" target="_blank" rel="noopener noreferrer">Casino Royale — Chris Cornell</a><span>Music video</span></li><li><a href="https://www.youtube.com/watch?v=78NELYY11Vw" target="_blank" rel="noopener noreferrer">Adriano Celentano — Confessa</a><span>Music video</span></li><li><a href="https://youtu.be/rPhLOrJqdvY?feature=shared" target="_blank" rel="noopener noreferrer">Man on the Moon, fragment</a><span>Video</span></li><li><a href="https://youtu.be/IWHAc65krLM?feature=shared" target="_blank" rel="noopener noreferrer">Valerian and the City of a Thousand Planets</a><span>Music video, film</span></li><li><a href="https://youtu.be/spn9hW3PQnw?feature=shared" target="_blank" rel="noopener noreferrer">Giorgos Mazonakis — Savvato</a><span>Music video</span></li><li><a href="https://www.youtube.com/watch?v=fQhcOJHTdb4" target="_blank" rel="noopener noreferrer">Prince of Egypt</a><span>Biblical, music video</span></li></ul></details></section><section id="contacts" class="block contact"><div><div class="kicker">Contact</div>
-<h2>Discuss a project</h2><p>Start with a short description of the problem and any measurements or calculations you already have.</p></div>
+ <details id="inspiration"><summary>Music and film <small>08</small></summary><ul class="mw-inspiration"><li><a href="https://youtu.be/BoqSYM4ZS-E?feature=shared" target="_blank" rel="noopener noreferrer">LP — Lost On You</a><span>Music video</span></li><li><a href="https://youtu.be/EDvFUXXsrDg?feature=shared" target="_blank" rel="noopener noreferrer">Through thorns to the stars</a><span>Video</span></li><li><a href="https://youtu.be/YnzgdBAKyJo?feature=shared" target="_blank" rel="noopener noreferrer">Casino Royale — Chris Cornell</a><span>Music video</span></li><li><a href="https://www.youtube.com/watch?v=78NELYY11Vw" target="_blank" rel="noopener noreferrer">Adriano Celentano — Confessa</a><span>Music video</span></li><li><a href="https://youtu.be/rPhLOrJqdvY?feature=shared" target="_blank" rel="noopener noreferrer">Man on the Moon, fragment</a><span>Video</span></li><li><a href="https://youtu.be/IWHAc65krLM?feature=shared" target="_blank" rel="noopener noreferrer">Valerian and the City of a Thousand Planets</a><span>Music video, film</span></li><li><a href="https://youtu.be/spn9hW3PQnw?feature=shared" target="_blank" rel="noopener noreferrer">Giorgos Mazonakis — Savvato</a><span>Music video</span></li><li><a href="https://www.youtube.com/watch?v=fQhcOJHTdb4" target="_blank" rel="noopener noreferrer">Prince of Egypt</a><span>Biblical, music video</span></li></ul></details></section><div class="ticker">
+ <div class="tape"><div class="line"><p class="statement">We reject all forms of aggression. We try to hold on to our humanity.</p></div></div>
+ <button type="button" class="run" data-play="Scroll the motto" data-pause="Pause the motto" aria-label="Pause the motto" hidden><svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path/></svg></button>
+</div>
+<section id="contacts" class="block contact"><div>
+<h2>Contact and collaboration</h2><p>I welcome interesting engineering problems, joint research, experiments and good conversation.</p></div>
 <div><a class="address" href="mailto:devorvant@gmail.com">devorvant@gmail.com</a>
 <div class="links"><a class="out" href="https://vvtol.com/">VVTOL.com <span aria-hidden="true"><svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></span></a><a class="out" href="https://t.me/Devorvant">Telegram <span aria-hidden="true"><svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></span></a><a class="out" href="https://www.linkedin.com/in/sergey-teterin/">LinkedIn <span aria-hidden="true"><svg class="ext" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2.5 13.5 13 3M3.5 3H13v9.5"/></svg></span></a></div>
 <details><summary>Support this project</summary><div class="mw-support"><p>If you want to help the development of projects or place an advertisement — Bitcoin wallet:<code>16ATcBdaW29e3GNAf6WWT1GgEmGRpQV1a5</code></p></div></details></div>
-</section><p class="statement">We do not accept any form of aggression. We try to maintain the human form.</p></main>
+</section></main>
 <footer class="wrap"><a href="index_en.html">Devorvant · Sergey Teterin</a><a href="#contacts">Get in touch</a><a href="#top">Back to top ↑</a></footer>
 </body></html>
