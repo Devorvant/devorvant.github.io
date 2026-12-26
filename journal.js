@@ -76,7 +76,7 @@ if (sketch) {
   function setPlayback(active) {
     playing = active;
     drawing.classList.toggle('in-flight', active);
-    drawing.src = active ? 'index_files/devorvant-flight.webp' : still;
+    drawing.src = active ? 'index_files/devorvant-breeze.svg' : still;
     toggle.title = active ? toggle.dataset.pause : toggle.dataset.play;
     toggle.setAttribute('aria-label', toggle.title);
     icon.setAttribute('d', active ? 'M4 3h4v14H4zM12 3h4v14h-4z' : 'M5 3l12 7-12 7z');
