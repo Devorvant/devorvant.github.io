@@ -6,3 +6,4 @@
 .stamp img{display:block;width:min(60vw,268px);height:auto;margin:0 auto 12px;clip-path:polygon(0% 50%,3% 39%,6% 27%,12% 18%,23% 10%,32% 4%,43% 1%,57% 1%,70% 4%,80% 8%,89% 19%,96% 31%,99% 44%,99% 58%,96% 70%,89% 83%,78% 92%,65% 96%,52% 99%,39% 98%,28% 94%,18% 89%,10% 81%,5% 70%,2% 60%);border-radius:48%}
 @media(prefers-reduced-motion:no-preference){.xiii-link img,.stamp img{transition:transform .25s}.xiii-link:is(:hover,:focus-visible) img,.stamp:is(:hover,:focus-visible) img{transform:scale(1.055)}}
 @media(max-width:900px){.motto{padding:22px 4%;min-height:0}.motto .xiii-link{display:block;margin:18px auto 0;position:static;transform:none;width:fit-content;font-size:19px}.xiii-link img{width:clamp(148px,42vw,185px)}.motto .sketch{width:21%;bottom:12%}.motto p{max-width:570px;margin:auto}}
+@media(max-width:600px){.xiii-link img{width:clamp(96px,28vw,124px)}}
