@@ -348,3 +348,7 @@ svg.ext{display:inline-block;width:.87em;height:.87em;vertical-align:-.015em;max
 @keyframes keep-plate{from,to{visibility:visible}}
 @keyframes ink-out{from{opacity:1}to{opacity:0}}
 @keyframes ink-in{from{opacity:0}to{opacity:1}}
+
+.motto .xiii-link{display:inline-block;margin-top:8px;padding:4px 8px;color:#fff4d6;font:italic 700 19px/1.2 "Cormorant Garamond",var(--serif);text-underline-offset:4px}
+.motto .xiii-link:is(:hover,:focus-visible){color:#fff453;text-decoration:underline}
+@media(max-width:600px){.motto .xiii-link{font-size:17px}}
