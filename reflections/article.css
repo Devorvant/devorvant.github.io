@@ -57,3 +57,9 @@ h1{font-size:clamp(43px,8.5vw,71px);max-width:17ch;margin-bottom:15px}
 .previous-essay{padding:21px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:8px;font-size:17px}
 .previous-essay span{font:12px/1.5 "Courier New",monospace;text-transform:uppercase;letter-spacing:.07em;color:var(--soft)}
 .previous-essay a{color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#c8a596}
+
+/* Reflections 03: section headings and unaltered painting */
+.article h2{font:400 1.48em/1.2 Georgia,serif;color:var(--ink);margin:1.75em 0 .65em;letter-spacing:-.02em;text-wrap:balance}
+.cover figure.painting img{aspect-ratio:auto;object-fit:contain}
+figcaption a{text-decoration:underline;text-underline-offset:3px}
+.previous-essay+.previous-essay{margin-top:22px}
