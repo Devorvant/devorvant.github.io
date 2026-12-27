@@ -67,3 +67,10 @@ figcaption a{text-decoration:underline;text-underline-offset:3px}
 /* Keep the long Russian title inside its cover column at narrow widths. */
 .encounter-essay[lang=ru] .cover h1{font-size:clamp(32px,4.1vw,64px);overflow-wrap:anywhere}
 @media(max-width:850px){.encounter-essay[lang=ru] .cover h1{font-size:clamp(29px,8.5vw,57px);max-width:100%}}
+
+.petal-story .dek{font:italic 400 clamp(24px,2.4vw,32px)/1.23 Cormorant,Georgia,serif;color:#344b53;max-width:23ch;text-wrap:balance}
+.petal-story .article .letter{color:#8e4025;font:italic 400 clamp(28px,3.2vw,40px)/1.18 Cormorant,Georgia,serif;margin:1.15em 0 1.4em}
+.petal-story .cover-copy{min-width:0}
+.petal-story h1{font-size:clamp(36px,4.85vw,70px)}
+@media(max-width:850px){.petal-story h1{font-size:clamp(40px,10.5vw,62px)}}
+@media print{.petal-story .previous-essay{display:none}.petal-story .cover{margin-bottom:20px}.petal-story .article p{break-inside:avoid}.petal-story .article .letter{break-before:avoid}.petal-story .close{margin:12px auto}}
