@@ -63,3 +63,7 @@ h1{font-size:clamp(43px,8.5vw,71px);max-width:17ch;margin-bottom:15px}
 .cover figure.painting img{aspect-ratio:auto;object-fit:contain}
 figcaption a{text-decoration:underline;text-underline-offset:3px}
 .previous-essay+.previous-essay{margin-top:22px}
+
+/* Keep the long Russian title inside its cover column at narrow widths. */
+.encounter-essay[lang=ru] .cover h1{font-size:clamp(32px,4.1vw,64px);overflow-wrap:anywhere}
+@media(max-width:850px){.encounter-essay[lang=ru] .cover h1{font-size:clamp(29px,8.5vw,57px);max-width:100%}}
