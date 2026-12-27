@@ -74,3 +74,5 @@ figcaption a{text-decoration:underline;text-underline-offset:3px}
 .petal-story h1{font-size:clamp(36px,4.85vw,70px)}
 @media(max-width:850px){.petal-story h1{font-size:clamp(40px,10.5vw,62px)}}
 @media print{.petal-story .previous-essay{display:none}.petal-story .cover{margin-bottom:20px}.petal-story .article p{break-inside:avoid}.petal-story .article .letter{break-before:avoid}.petal-story .close{margin:12px auto}}
+
+.petal-story .story-break{width:3.2em;margin:2.1em auto;border:0;border-top:1px solid var(--accent)}
