@@ -366,3 +366,5 @@ svg.ext{display:inline-block;width:.87em;height:.87em;vertical-align:-.015em;max
  .mast nav{order:6;flex:0 0 100%;justify-content:center;gap:20px;margin:0}
 }
 @media(max-width:600px){.reflection-feature{grid-template-columns:1fr;gap:18px}}
+
+.reflection-feature + .reflection-feature{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
