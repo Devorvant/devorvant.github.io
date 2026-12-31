@@ -1,42 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://devorvant.ru/article1.html</loc>
-  </url>
-  <url>
-    <loc>https://devorvant.ru/article1_en.html</loc>
-  </url>
-  <url>
-    <loc>https://devorvant.ru/article2.html</loc>
-  </url>
-  <url>
-    <loc>https://devorvant.ru/article2_en.html</loc>
-  </url>
-  <url>
-    <loc>https://devorvant.ru/article3.html</loc>
-  </url>
-  <url>
-    <loc>https://devorvant.ru/article3_en.html</loc>
-  </url>
-  <url>
-    <loc>https://devorvant.ru/article4.html</loc>
-  </url>
-  <url>
-    <loc>https://devorvant.ru/article4_en.html</loc>
-  </url>
-  <url>
-    <loc>https://devorvant.ru/blog.html</loc>
-  </url>
-  <url>
-    <loc>https://devorvant.ru/blog_en.html</loc>
-  </url>
-  <url>
-    <loc>https://devorvant.ru/index_en.html</loc>
-  </url>
-  <url>
-    <loc>https://devorvant.ru/</loc>
-  </url>
-  
+  <url><loc>https://devorvant.ru/article1.html</loc></url>
+  <url><loc>https://devorvant.ru/article1_en.html</loc></url>
+  <url><loc>https://devorvant.ru/article2.html</loc></url>
+  <url><loc>https://devorvant.ru/article2_en.html</loc></url>
+  <url><loc>https://devorvant.ru/article3.html</loc></url>
+  <url><loc>https://devorvant.ru/article3_en.html</loc></url>
+  <url><loc>https://devorvant.ru/article4.html</loc></url>
+  <url><loc>https://devorvant.ru/article4_en.html</loc></url>
+  <url><loc>https://devorvant.ru/blog.html</loc></url>
+  <url><loc>https://devorvant.ru/blog_en.html</loc></url>
+  <url><loc>https://devorvant.ru/index_en.html</loc></url>
+  <url><loc>https://devorvant.ru/</loc></url>
   <url><loc>https://devorvant.ru/evtol-flight.html</loc></url>
   <url><loc>https://devorvant.ru/evtol-flight_en.html</loc></url>
   <url><loc>https://devorvant.ru/xiii/</loc></url>
@@ -50,4 +25,7 @@
   <url><loc>https://devorvant.ru/reflections/petal/index_en.html</loc></url>
   <url><loc>https://devorvant.ru/reflections/leaf/</loc></url>
   <url><loc>https://devorvant.ru/reflections/leaf/index_en.html</loc></url>
+  <url><loc>https://devorvant.ru/xiii/index_en.html</loc></url>
+  <url><loc>https://devorvant.ru/xiii/seal.html</loc></url>
+  <url><loc>https://devorvant.ru/xiii/seal_en.html</loc></url>
 </urlset>
