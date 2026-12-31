@@ -63,6 +63,73 @@
       margin-bottom: 30px;
     }
   </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://vvtol.com/about/#person",
+      "name": "Сергей Тетерин",
+      "alternateName": "Sergey Teterin",
+      "url": "https://vvtol.com/about/",
+      "image": "https://vvtol.com/about/sergey-teterin.png",
+      "jobTitle": "Инженер по системам управления",
+      "sameAs": [
+        "https://www.linkedin.com/in/sergey-teterin/",
+        "https://vvtol.com/ru/about/",
+        "https://devorvant.ru/#about",
+        "https://devorvant.ru/index_en.html#about"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://devorvant.ru/#website",
+      "url": "https://devorvant.ru/",
+      "name": "Devorvant",
+      "inLanguage": [
+        "ru",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://vvtol.com/about/#person"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://devorvant.ru/article3.html#webpage",
+      "url": "https://devorvant.ru/article3.html",
+      "name": "Google и Meta: Власть, ИИ и контроль",
+      "description": "ИИ, корпорации Google и Meta, власть и цифровой контроль: философия и технологии будущего.",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://devorvant.ru/#website"
+      },
+      "publisher": {
+        "@id": "https://vvtol.com/about/#person"
+      },
+      "mainEntity": {
+        "@id": "https://devorvant.ru/article3.html#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://devorvant.ru/article3.html#article",
+      "url": "https://devorvant.ru/article3.html",
+      "inLanguage": "ru",
+      "mainEntityOfPage": {
+        "@id": "https://devorvant.ru/article3.html#webpage"
+      },
+      "publisher": {
+        "@id": "https://vvtol.com/about/#person"
+      },
+      "description": "ИИ, корпорации Google и Meta, власть и цифровой контроль: философия и технологии будущего.",
+      "headline": "ИИ, власть и цифровой контроль"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 

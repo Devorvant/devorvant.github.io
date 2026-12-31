@@ -116,6 +116,56 @@
         color: #cccccc;
     }
     </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://vvtol.com/about/#person",
+      "name": "Сергей Тетерин",
+      "alternateName": "Sergey Teterin",
+      "url": "https://vvtol.com/about/",
+      "image": "https://vvtol.com/about/sergey-teterin.png",
+      "jobTitle": "Инженер по системам управления",
+      "sameAs": [
+        "https://www.linkedin.com/in/sergey-teterin/",
+        "https://vvtol.com/ru/about/",
+        "https://devorvant.ru/#about",
+        "https://devorvant.ru/index_en.html#about"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://devorvant.ru/#website",
+      "url": "https://devorvant.ru/",
+      "name": "Devorvant",
+      "inLanguage": [
+        "ru",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://vvtol.com/about/#person"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://devorvant.ru/blog.html#webpage",
+      "url": "https://devorvant.ru/blog.html",
+      "name": "Блог",
+      "description": "Людены, MATLAB, eVTOL, робототехника, философия одиночного пути, Лида Мониава, внутренняя честность — всё в одном блоге о трансформации через технологии",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://devorvant.ru/#website"
+      },
+      "publisher": {
+        "@id": "https://vvtol.com/about/#person"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 

@@ -83,6 +83,56 @@
       }
     }
   </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://vvtol.com/about/#person",
+      "name": "Sergey Teterin",
+      "alternateName": "Сергей Тетерин",
+      "url": "https://vvtol.com/about/",
+      "image": "https://vvtol.com/about/sergey-teterin.png",
+      "jobTitle": "Control systems engineer",
+      "sameAs": [
+        "https://www.linkedin.com/in/sergey-teterin/",
+        "https://vvtol.com/ru/about/",
+        "https://devorvant.ru/#about",
+        "https://devorvant.ru/index_en.html#about"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://devorvant.ru/#website",
+      "url": "https://devorvant.ru/",
+      "name": "Devorvant",
+      "inLanguage": [
+        "ru",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://vvtol.com/about/#person"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://devorvant.ru/blog_en.html#webpage",
+      "url": "https://devorvant.ru/blog_en.html",
+      "name": "Blog",
+      "description": "Ludens, MATLAB, eVTOL, robotics, philosophy of the solo path, Lida Moniava, inner integrity — a blog about transformation through technology and truth",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://devorvant.ru/#website"
+      },
+      "publisher": {
+        "@id": "https://vvtol.com/about/#person"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 

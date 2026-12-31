@@ -164,6 +164,73 @@
         text-decoration: underline;
     }
     </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://vvtol.com/about/#person",
+      "name": "Сергей Тетерин",
+      "alternateName": "Sergey Teterin",
+      "url": "https://vvtol.com/about/",
+      "image": "https://vvtol.com/about/sergey-teterin.png",
+      "jobTitle": "Инженер по системам управления",
+      "sameAs": [
+        "https://www.linkedin.com/in/sergey-teterin/",
+        "https://vvtol.com/ru/about/",
+        "https://devorvant.ru/#about",
+        "https://devorvant.ru/index_en.html#about"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://devorvant.ru/#website",
+      "url": "https://devorvant.ru/",
+      "name": "Devorvant",
+      "inLanguage": [
+        "ru",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://vvtol.com/about/#person"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://devorvant.ru/article1.html#webpage",
+      "url": "https://devorvant.ru/article1.html",
+      "name": "Стругацкие",
+      "description": "Философский анализ образа Людена у Стругацких. Эволюция, интеллект, одиночество и трансчеловеческие идеи.",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://devorvant.ru/#website"
+      },
+      "publisher": {
+        "@id": "https://vvtol.com/about/#person"
+      },
+      "mainEntity": {
+        "@id": "https://devorvant.ru/article1.html#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://devorvant.ru/article1.html#article",
+      "url": "https://devorvant.ru/article1.html",
+      "inLanguage": "ru",
+      "mainEntityOfPage": {
+        "@id": "https://devorvant.ru/article1.html#webpage"
+      },
+      "publisher": {
+        "@id": "https://vvtol.com/about/#person"
+      },
+      "description": "Философский анализ образа Людена у Стругацких. Эволюция, интеллект, одиночество и трансчеловеческие идеи.",
+      "headline": "Людены — человек будущего по Стругацким"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
